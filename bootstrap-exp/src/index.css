@@ -1,0 +1,26 @@
+
+/* index.css */
+
+/* Reset some default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global body styling */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+    sans-serif;
+  background-color: #f8f9fa; /* light Bootstrap background */
+  color: #212529;
+  min-height: 100vh;
+}
+
+/* Improve input focus appearance */
+input:focus,
+button:focus {
+  outline: none;
+  box-shadow: none;
+}

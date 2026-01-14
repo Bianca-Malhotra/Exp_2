@@ -1,0 +1,64 @@
+/* App.css */
+
+/* Space below fixed navbar */
+.page-content {
+  padding-top: 90px;
+  min-height: 100vh;
+}
+
+/* Landing content */
+.page-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+}
+
+/* Subtitle text */
+.page-content p {
+  font-size: 1.1rem;
+  color: #6c757d;
+}
+
+/* Centered hero section */
+.page-content .text-center {
+  margin-top: 6rem;
+}
+
+/* Image container */
+.image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem 1rem;
+}
+
+/* Product image */
+.image-container img {
+  max-width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Navbar shadow for premium feel */
+.navbar {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Search button hover */
+.btn-outline-light:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+.carousel-img {
+  height: 280px;       /* smaller size */
+  object-fit: cover;
+}
+
+.carousel {
+  max-width: 900px;    /* keeps it compact */
+  margin: auto;
+}

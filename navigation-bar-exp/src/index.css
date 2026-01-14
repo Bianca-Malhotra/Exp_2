@@ -1,0 +1,51 @@
+/* index.css */
+
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global Typography */
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f8f9fa;
+  color: #212529;
+  line-height: 1.6;
+}
+
+/* Remove default anchor underline */
+a {
+  text-decoration: none;
+}
+
+/* Navbar brand global override */
+.navbar-brand {
+  letter-spacing: 1px;
+  font-size: 1.4rem;
+}
+
+/* Improve navbar link spacing */
+.navbar-nav .nav-link {
+  padding: 0.5rem 1rem;
+  font-weight: 800;
+}
+
+/* Disabled link styling */
+.nav-link.disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Smooth hover transition */
+.nav-link,
+.btn {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Search input focus */
+.form-control:focus {
+  box-shadow: none;
+  border-color: #000;
+}
